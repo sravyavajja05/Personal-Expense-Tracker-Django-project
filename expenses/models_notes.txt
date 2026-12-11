@@ -1,0 +1,1 @@
+The Expense model is defined in models.py. Django creates the database table through migrations.

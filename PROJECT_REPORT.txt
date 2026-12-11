@@ -1,0 +1,64 @@
+PROJECT REPORT
+PERSONAL EXPENSE TRACKER
+
+1. INTRODUCTION
+The Personal Expense Tracker is a simple application developed using Python
+and the Django framework. It helps users record and organize their daily
+expenses. The project uses SQLite to store expense information.
+
+2. OBJECTIVE
+- To maintain a record of daily expenses.
+- To organize expenses by category.
+- To view expenses by date and category.
+- To calculate the total amount spent.
+- To make expense records easy to update and manage.
+
+3. TECHNOLOGIES USED
+- Programming language: Python
+- Web framework: Django
+- Database: SQLite
+- Data access: Django ORM
+- Management interface: Django Admin
+
+4. MODULES
+Expense Management:
+Users with administrator access can add, view, update, and delete expense
+records through Django Admin.
+
+Category Management:
+Expenses can be classified into categories such as Food, Travel, Education,
+Shopping, Bills, Health, and Other.
+
+Search and Filtering:
+Expense records can be searched by title or notes and filtered by category
+and date.
+
+Expense Summary:
+The application provides total spending and category-wise totals through
+Django Admin summary actions.
+
+5. DATABASE DESIGN
+Expense:
+- title: short description of the expense
+- amount: expense amount
+- category: expense category
+- expense_date: date of expense
+- payment_method: method used for payment
+- notes: optional additional information
+- created_at: record creation time
+- updated_at: last modification time
+
+6. SYSTEM REQUIREMENTS
+- Python 3.10 or later
+- Django 5.x
+- Windows, macOS, or Linux
+- A modern web browser
+
+7. HOW TO RUN
+Install dependencies using requirements.txt, run migrations, create a
+superuser, and start the development server. Open /admin/ in a browser.
+
+8. CONCLUSION
+The Personal Expense Tracker demonstrates how Django models, database
+operations, validation, filtering, and the built-in administration interface
+can be used to create a practical expense management application.
