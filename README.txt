@@ -54,6 +54,17 @@ OPTIONAL
 Run the automated checks:
    python manage.py check
 
+RENDER DEPLOYMENT
+1. Connect this GitHub repository to Render and create a Blueprint from
+   render.yaml. It creates a free web service and PostgreSQL database.
+2. After the first deploy, create an administrator from the Render Shell:
+   python manage.py createsuperuser
+3. Open /admin/ on the service URL and sign in with that account.
+
+The free PostgreSQL database expires after its free period; export any data
+you need to keep before it expires. Render free web services may sleep when
+idle.
+
 PROJECT STRUCTURE
 expense_tracker/       Django project configuration
 expenses/              Expense application
